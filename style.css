@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    background-color: rgb(39, 39, 39);
+    color: #fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    padding-left: 20px;
+}
+
+.navdiv{       /*para hacer bloque como linea*/
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.nav-links {   /*quitar formato viisual de link*/
+    list-style-type: none;
+}
+
+.nav-links li {
+    margin-right: 20px;
+    display: inline-block;   /*para que los links estén horiontales y no verticales*/
+    color: #fff;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+}
+
+#cierra{
+    margin-right: 20px;
+    background-color: rgb(30, 206, 206);
+    color: #fff;
+}
+
+.contenido{
+    display:flex;
+    gap:100px;
+    margin: 10px 60px;
+}
+
+.tarjeta, .educacion, .solicitudes, .conexiones {
+    background-color: white;
+    border-radius: 20px; /*curvear 4 esquinas*/
+    box-shadow: 3px 3px 5px 0px #e2e2e2;
+}
+
+.educacion h1, .educacion p{margin-left: 45px;}    
+
+.solicitudes{
+    flex-direction: column;
+    margin:30px;
+}
+.solicitudes img{
+    border-radius: 15%;
+    border: 2px solid rgb(30, 206, 206);
+    height: 50px ;
+    width: 50px;
+}
+
+.conexiones{
+    flex-direction: column;
+    margin:30px;
+    width: 500px;
+}
+
+.conexiones img{
+    border-radius: 50%;
+    border: 2px solid black;
+    height: 50px ;
+    width: 50px;
+}
+
+.personas ul{ padding: 0; margin: 0;}
+.personas li{
+    padding: 5px 0;
+    display:flex;
+    align-items: center;
+    gap: 15px;
+}
+.personas ul{margin-left: 30px;}
+.personas h2{margin-left: 10px;}
+
+li{
+    list-style-type: none;   /* quita punto a lista desordenada*/
+}
+
+.ss{
+    background-color: transparent;  /*boton solo simbolo*/
+    border-radius: 50%;
+    border-color: rgb(248, 83, 185);
+    color: rgb(248, 83, 185); ;
+}
+
+/*-------mezcla con core tarjeta de usuario------------------*/
+.tarjeta{
+    width: 800px;
+    height: 520px;
+}
+
+.sup{
+    background-color: rgb(30, 206, 206);
+    height: 100px;
+    width: 760px;
+    border-top-left-radius: 20px;  /*curvear esquinas por separado izquierda y derecha arriba*/
+    border-top-right-radius: 20px;
+    position: relative; 
+    display: flex;
+    justify-content: flex-start;/*imagen hacia la izquierda*/
+    align-items: flex-end;   /*imagen hacia abajo*/
+    padding-left: 40px;
+}
+
+
+#chica{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;  /*hacer circular*/
+    border: 5px solid white;
+    position: relative; 
+    bottom: -100px;  /*la mueve hacia más abajo*/
+}
+
+.inf{
+    margin-top: 125px;
+    margin-left: 45px;
+}
+
+h1 , p{ 
+    font-family: Arial, Helvetica, sans-serif;  /*tipo de letra*/
+    color: rgb(75, 75, 75);
+}
+
+h1{
+    font: 4.5em;  /*tamaño de letra*/
+}
+
+.bt{
+    margin-top: 30px;
+    border: none; /*quitabordea boton*/
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(52, 111, 236);
+}  
